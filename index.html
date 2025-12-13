@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        background-color: black;
+        transition: all ease;
+    }
+    #lottery-box{
+        /* border: 1px solid black; */
+        display: flex;
+        margin: 0px 50px;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap; 
+        gap: 10px;
+    }
+    .prizes{
+        background-color: rgb(3, 106, 203);
+        color: white;
+        text-align: center;
+        padding: 10px;
+        width: 250px;
+    }
+    .winning{
+        background-color: rgb(5, 222, 34) ;
+        border-radius: 20px;
+    }
+    .highlight{
+        border-radius: 20px;
+        background-color: white;
+        color: black;
+    }
+    .draw{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+    button{
+        background-color: rgb(233, 148, 91);
+        color: black;
+        padding: 10px;
+        width: 100px;
+        border: none;
+    }
+    button:hover{
+        background-color: rgb(137, 58, 5);
+        border: none;
+    }
+    p{
+        font-size: large;
+        font-weight: 600;
+        color: white;
+    }
+        @media (max-width: 769px) and (max-width: 1024px) {
+        #lottery-box{
+        display: flex;
+        margin: 0px 50px;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap; 
+        gap: 10px;
+    }
+     .prizes{
+        background-color: rgb(3, 106, 203);
+        color: white;
+        text-align: center;
+        padding: 10px;
+        height: 20px;
+        width: 100px;
+        font-size: 10px;
+    }
+    .winning{
+        background-color: rgb(5, 222, 34) ;
+        border-radius: 50px;
+    }
+    .highlight{
+        border-radius: 50px;
+        background-color: white;
+        color: black;
+    }
+    .draw{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+    button{
+        background-color: rgb(233, 148, 91);
+        color: black;
+        padding: 10px;
+        width: 100px;
+        border: none;
+    }
+    button:hover{
+        background-color: rgb(137, 58, 5);
+        border: none;
+    }
+    p{
+        font-size: small;
+        font-weight: 600;
+        color: white;
+    }   
+    }
+    @media (max-width: 448px) {
+        #lottery-box{
+        display: flex;
+        margin: 0px 50px;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap; 
+        gap: 10px;
+    }
+     .prizes{
+        background-color: rgb(3, 106, 203);
+        color: white;
+        text-align: center;
+        padding: 10px;
+        width: 70px;
+        height: 15px;
+        font-size: 8px;
+    }
+    .winning{
+        background-color: rgb(5, 222, 34) ;
+        border-radius: 50px;
+    }
+    .highlight{
+        border-radius: 50px;
+        background-color: white;
+        color: black;
+    }
+    .draw{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+    button{
+        background-color: rgb(233, 148, 91);
+        color: black;
+        padding: 10px;
+        width: 50px;
+        border: none;
+    }
+    button:hover{
+        background-color: rgb(137, 58, 5);
+        border: none;
+    }
+    p{
+        font-size: 8px;
+        font-weight: 600;
+        color: white;
+    }   
+    }
+</style>
+<body>
+    <h1 style="text-align: center;color: rgb(7, 47, 242);">Lottery</h1>
+    <div id="lottery-box">
+
+    </div>
+
+    <div class="draw">
+        <p id="para"></p>
+        <button id="btn">draw</button>
+    </div>
+    
+    <!-- <canvas id="confetti"></canvas> -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script> -->
+    <script src="./script.js"></script>
+</body>
+</html>
